@@ -1,0 +1,3 @@
+id,company,sector,city,region,employees,ownership,generation,signal,signalType,readiness,score,lastUpdate,sourceName,sourceUrl,nextAction
+S-001,Atlas Foods SARL (example),Food & beverage,Casablanca,Casablanca-Settat,120-200,Family-owned (reported),2nd gen,Founder retirement announced in local press,Succession,High,86,2026-03-12,Local press mention (sample),,Confirm management succession plan; map advisors
+S-002,Rif Packaging (example),Packaging / Industrials,Tangier,Tanger-Tétouan-Al Hoceima,80-150,Founder-led,1st→2nd,New plant investment; potential capital need,Growth / capital need,Medium,78,2026-02-04,Company website/news (sample),,Validate ownership and appetite for minority partner
