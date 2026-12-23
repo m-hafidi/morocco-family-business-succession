@@ -1,10 +1,24 @@
 export const leads = [
-  { id:"S-001", company:"Atlas Foods SARL (example)", sector:"Food & beverage", city:"Casablanca", region:"Casablanca-Settat", employees:"120-200", ownership:"Family-owned (reported)", generation:"2nd gen", signal:"Founder retirement announced in local press", signalType:"Succession", readiness:"High", score:86, lastUpdate:"2026-03-12", sourceName:"Local press mention (sample)", sourceUrl:"", nextAction:"Confirm management succession plan; map advisors" },
-  { id:"S-002", company:"Rif Packaging (example)", sector:"Packaging / Industrials", city:"Tangier", region:"Tanger-Tétouan-Al Hoceima", employees:"80-150", ownership:"Founder-led", generation:"1st→2nd", signal:"New plant investment; potential capital need", signalType:"Growth / capital need", readiness:"Medium", score:78, lastUpdate:"2026-02-04", sourceName:"Company website/news (sample)", sourceUrl:"", nextAction:"Validate ownership and appetite for minority partner" },
-  { id:"S-003", company:"Marrakech Hospitality Group (example)", sector:"Hospitality", city:"Marrakech", region:"Marrakech-Safi", employees:"200-350", ownership:"Family-owned", generation:"2nd gen", signal:"Non-family GM hired; governance professionalization", signalType:"Governance", readiness:"Medium", score:72, lastUpdate:"2025-12-18", sourceName:"LinkedIn/company update (sample)", sourceUrl:"", nextAction:"Assess asset ownership vs operating company" },
-  { id:"S-004", company:"Souss Agri Services (example)", sector:"Agribusiness services", city:"Agadir", region:"Souss-Massa", employees:"60-100", ownership:"Family-owned", generation:"1st→2nd", signal:"Export expansion and distributor search", signalType:"Strategic partnership", readiness:"Medium", score:69, lastUpdate:"2026-01-22", sourceName:"Trade fair listing (sample)", sourceUrl:"", nextAction:"Screen for carve-out or JV opportunity" },
-  { id:"S-005", company:"Casa Distribution Network (example)", sector:"Distribution", city:"Casablanca", region:"Casablanca-Settat", employees:"150-300", ownership:"Family-owned", generation:"2nd gen", signal:"Competitor consolidation in region", signalType:"Market consolidation", readiness:"Medium", score:63, lastUpdate:"2026-04-01", sourceName:"Sector report (sample)", sourceUrl:"", nextAction:"Build buyer map / consolidation thesis" },
-  { id:"S-006", company:"Northern Logistics Co. (example)", sector:"Logistics", city:"Tetouan", region:"Tanger-Tétouan-Al Hoceima", employees:"40-80", ownership:"Owner-managed", generation:"1st gen", signal:"Owner nearing retirement age (public profile estimate)", signalType:"Succession", readiness:"Low", score:57, lastUpdate:"2025-11-09", sourceName:"Public registry/profile (sample)", sourceUrl:"", nextAction:"Verify age/intent through advisor channel" },
-  { id:"S-007", company:"Fes Pharma Wholesale (example)", sector:"Healthcare distribution", city:"Fes", region:"Fès-Meknès", employees:"90-140", ownership:"Family-owned", generation:"2nd gen", signal:"Shareholder restructuring filed", signalType:"Ownership change", readiness:"High", score:81, lastUpdate:"2026-04-15", sourceName:"Registry/legal notice (sample)", sourceUrl:"", nextAction:"Pull filing; identify stake and valuation context" },
-  { id:"S-008", company:"Oujda Plastics (example)", sector:"Manufacturing", city:"Oujda", region:"Oriental", employees:"70-120", ownership:"Founder-led", generation:"1st gen", signal:"No digital presence; strong local market share", signalType:"Off-market", readiness:"Low", score:52, lastUpdate:"2026-02-28", sourceName:"Field research (sample)", sourceUrl:"", nextAction:"Validate financials through local intermediary" }
+  {
+    id: "FB-2026-001",
+    company: "Holmarcom Group",
+    sector: "Diversified holding / financial services",
+    city: "Casablanca",
+    region: "Casablanca-Settat",
+    employees: "Not captured",
+    ownership: "Moroccan family group (self-described by company)",
+    generation: "Not disclosed in cited sources",
+    signal: "Holmarcom Finance Company completed the acquisition of BNP Paribas’s BMCI stake; its official release states 67% and MAD 672.10 per share, including a control premium.",
+    signalType: "Public M&A / acquirer activity",
+    readiness: "Profile only",
+    score: null,
+    confidence: "High",
+    sourceDate: "2026-11",
+    lastUpdate: "2026-11",
+    sourceName: "Holmarcom official BMCI closing announcement",
+    sourceUrl: "https://www.holmarcom.ma/holmarcom-finance-company-finalise-l39acquisition-de-la-participation-de-bnp-paribas-dans-la-bmci/",
+    ownershipSourceName: "Holmarcom official group profile",
+    ownershipSourceUrl: "https://www.holmarcom.ma/",
+    nextAction: "Use as a buyer / public precedent profile only. Do not classify as a succession or sale target. Track any official follow-up on the stated BMCI–Crédit du Maroc rapprochement."
+  }
 ];
